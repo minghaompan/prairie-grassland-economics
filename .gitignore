@@ -221,3 +221,41 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ArcGIS geodatabases and projects
+*.gdb/
+*.aprx
+*.sde
+*.lock
+
+# Large spatial datasets
+*.tif
+*.tiff
+*.shp
+*.shx
+*.dbf
+*.gpkg
+
+# Private and restricted research files
+data/raw/
+data/confidential/
+private/
+outputs/unpublished/
+
+# Temporary files
+~$*
+*.tmp
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python temporary files
+__pycache__/
+.venv/
